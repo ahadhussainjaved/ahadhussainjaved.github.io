@@ -129,7 +129,7 @@ h3, h4 { letter-spacing: -.015em; }
 .expertise-list { margin: 0; padding-left: 1.2rem; color: var(--muted); font-size: .94rem; }
 .expertise-list li { margin: .35rem 0; }
 .expertise-list li::marker { color: var(--accent); }
-main p, main li { text-align: left; hyphens: none; overflow-wrap: normal; word-break: normal; }
+main p, main li { text-align: justify; text-align-last: left; hyphens: none; overflow-wrap: normal; word-break: normal; }
 #publications .publication-title, #publications .publication-authors, #publications .publication-venue { hyphens: none; overflow-wrap: normal; word-break: normal; }
 .hero p, .eyebrow, .timeline-date, .timeline-place, .entry-intro p, .profile-aside p { text-align: left; hyphens: none; }
 .contact-card h2 { font-size: 1.6rem; }
